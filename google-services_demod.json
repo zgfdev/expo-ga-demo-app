@@ -1,0 +1,124 @@
+{
+  "project_info": {
+    "project_number": "787263417790",
+    "project_id": "demoobxyz",
+    "storage_bucket": "demoobxyz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787263417790:android:729f4f1214449a0407ddef",
+        "android_client_info": {
+          "package_name": "com.anonymous.demoa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQw73S4A1tBznRseIxLqXECzVqA4RTB48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787263417790:android:d29adde28b15f27e07ddef",
+        "android_client_info": {
+          "package_name": "com.anonymous.demob"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQw73S4A1tBznRseIxLqXECzVqA4RTB48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787263417790:android:24e806ccda3a08b707ddef",
+        "android_client_info": {
+          "package_name": "com.anonymous.democ"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQw73S4A1tBznRseIxLqXECzVqA4RTB48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787263417790:android:112900119458354807ddef",
+        "android_client_info": {
+          "package_name": "com.anonymous.demod"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQw73S4A1tBznRseIxLqXECzVqA4RTB48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787263417790:android:2afb17f498888ca307ddef",
+        "android_client_info": {
+          "package_name": "com.google.firebase.quickstart.DemoApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQw73S4A1tBznRseIxLqXECzVqA4RTB48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787263417790:android:6e9d03c2ae2d6b1807ddef",
+        "android_client_info": {
+          "package_name": "io.invertase.firebase.analytics"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQw73S4A1tBznRseIxLqXECzVqA4RTB48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
